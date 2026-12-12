@@ -1,0 +1,12 @@
+DINA L’OR & JONATHAN ALEX — INVITATION NUMÉRIQUE
+
+Contenu :
+- index.html : page web de l’invitation
+- photo-couple-1.jpg : photo de couverture
+- photo-couple-2.jpg : photo intérieure
+- qr-rsvp.png : QR code lié au formulaire Google Forms
+
+Pour prévisualiser : ouvrir index.html dans un navigateur.
+Pour publier : déposer les quatre fichiers dans le même dossier sur un hébergeur de site statique (par exemple GitHub Pages).
+
+Le formulaire Google Forms est relié au bouton et au QR code. Vérifier le formulaire depuis un téléphone avant diffusion publique.
